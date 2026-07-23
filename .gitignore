@@ -1,0 +1,22 @@
+# NetBeans
+/nbbuild/
+/dist/
+/build/
+/nbdist/
+/.nb-gradle/
+
+# Compiled Java files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# NetBeans private files
+/nbproject/private/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
